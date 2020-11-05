@@ -1,5 +1,3 @@
-Welcome to the INDEX.HTML wiki!
-
 <html doctype>
 <head> 
 	<title>pachavita pal Mundo</title>
